@@ -1,0 +1,13 @@
+{
+  "name": "discord-broadcast-bot",
+  "version": "1.0.0",
+  "description": "Bot que envía un DM a todos los miembros del servidor al ejecutar un comando en consola",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
